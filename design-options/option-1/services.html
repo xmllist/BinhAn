@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Binh An Business Advisory</title>
+    <meta name="description" content="Comprehensive business advisory services including accounting, tax planning, business structuring, bookkeeping, and compliance for SMEs in South West Sydney.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#202245',
+                        teal: '#64c6c4',
+                        lightgreen: '#a3ca6a',
+                    },
+                    fontFamily: {
+                        heading: ['Poppins', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Open Sans', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed top-4 left-0 right-0 z-50 px-4 md:px-6">
+        <div class="max-w-7xl mx-auto bg-white/90 backdrop-blur-lg rounded-2xl shadow-lg border border-gray-200">
+            <div class="flex items-center justify-between px-6 py-4">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-navy font-heading">Binh An</a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-navy transition">Home</a>
+                    <a href="services.html" class="text-navy font-medium hover:text-teal transition">Services</a>
+                    <a href="about.html" class="text-gray-600 hover:text-navy transition">About</a>
+                    <a href="pricing.html" class="text-gray-600 hover:text-navy transition">Pricing</a>
+                    <a href="blog.html" class="text-gray-600 hover:text-navy transition">Resources</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-navy transition">Contact</a>
+                </div>
+
+                <div class="hidden md:block">
+                    <a href="https://calendly.com/binhan" target="_blank" class="inline-flex items-center px-6 py-3 bg-teal text-white font-semibold rounded-lg hover:bg-teal/90 transition min-h-[44px]">
+                        Book Discovery Call
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-navy min-h-[44px] min-w-[44px]" aria-label="Toggle menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden border-t border-gray-200 px-6 py-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="index.html" class="text-gray-600 hover:text-navy py-2 min-h-[44px] flex items-center">Home</a>
+                    <a href="services.html" class="text-navy font-medium py-2 min-h-[44px] flex items-center">Services</a>
+                    <a href="about.html" class="text-gray-600 hover:text-navy py-2 min-h-[44px] flex items-center">About</a>
+                    <a href="pricing.html" class="text-gray-600 hover:text-navy py-2 min-h-[44px] flex items-center">Pricing</a>
+                    <a href="blog.html" class="text-gray-600 hover:text-navy py-2 min-h-[44px] flex items-center">Resources</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-navy py-2 min-h-[44px] flex items-center">Contact</a>
+                    <a href="https://calendly.com/binhan" target="_blank" class="inline-flex items-center justify-center px-6 py-3 bg-teal text-white font-semibold rounded-lg hover:bg-teal/90 transition min-h-[44px]">
+                        Book Discovery Call
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-16 bg-gradient-to-br from-navy via-navy to-[#2a2d5f] text-white">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-teal rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-5xl font-bold font-heading mb-6 leading-tight">
+                    Comprehensive Business Advisory Services
+                </h1>
+                <p class="text-xl text-gray-300 leading-relaxed">
+                    Strategic solutions designed to help your business thrive, from accounting and tax to business structuring and compliance.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Detail -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Service 1: Accounting & Tax -->
+            <div id="accounting" class="mb-20 scroll-mt-32">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-navy/10 rounded-lg mb-6">
+                            <svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4 font-heading">Small Business Accounting & Tax</h2>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            Comprehensive accounting and tax compliance services tailored specifically for Australian small businesses. We handle the numbers so you can focus on growing your business.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Annual tax returns for businesses and individuals</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Annual financial statements preparation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Year-end tax planning consultations</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Ongoing email and telephone support</span>
+                            </li>
+                        </ul>
+                        <a href="pricing.html" class="inline-flex items-center text-teal font-semibold hover:text-navy transition text-lg min-h-[44px]">
+                            View Pricing
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 rounded-2xl p-8 border border-gray-200">
+                        <h3 class="text-2xl font-bold text-navy mb-6 font-heading">What's Included</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Tax Return Preparation</h4>
+                                    <p class="text-gray-600 text-sm">Complete preparation and lodgement of annual tax returns</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Financial Statements</h4>
+                                    <p class="text-gray-600 text-sm">Accurate financial reporting for compliance and decision-making</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">BAS Reconciliation</h4>
+                                    <p class="text-gray-600 text-sm">Quarterly Business Activity Statement preparation and reconciliation</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Ongoing Support</h4>
+                                    <p class="text-gray-600 text-sm">Year-round guidance via email and phone</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2: Tax Planning -->
+            <div id="tax-planning" class="mb-20 scroll-mt-32">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 lg:order-1 bg-gray-50 rounded-2xl p-8 border border-gray-200">
+                        <h3 class="text-2xl font-bold text-navy mb-6 font-heading">Strategic Approach</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Proactive Planning</h4>
+                                    <p class="text-gray-600 text-sm">Year-round strategy, not just end-of-year scrambling</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Wealth Creation Focus</h4>
+                                    <p class="text-gray-600 text-sm">Strategies aligned with long-term wealth building goals</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Compliance Assurance</h4>
+                                    <p class="text-gray-600 text-sm">All strategies fully compliant with Australian tax law</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Regular Reviews</h4>
+                                    <p class="text-gray-600 text-sm">Ongoing monitoring and adjustments as circumstances change</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 lg:order-2">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-navy/10 rounded-lg mb-6">
+                            <svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4 font-heading">Strategic Tax Planning</h2>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            Proactive tax strategies designed to minimize your tax liability while maximizing opportunities for wealth creation and business growth.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Personalized tax minimization strategies</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Capital gains tax planning and advice</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Superannuation and retirement planning</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Investment and dividend optimization</span>
+                            </li>
+                        </ul>
+                        <a href="contact.html" class="inline-flex items-center text-teal font-semibold hover:text-navy transition text-lg min-h-[44px]">
+                            Discuss Your Needs
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3: Business Structuring -->
+            <div id="structuring" class="mb-20 scroll-mt-32">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-navy/10 rounded-lg mb-6">
+                            <svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4 font-heading">Business Structuring</h2>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            Expert guidance on selecting and implementing the optimal business structure for tax efficiency, asset protection, and sustainable growth.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Entity structure analysis and recommendations</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Trust and company structure setup</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Asset protection strategies</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Business succession planning</span>
+                            </li>
+                        </ul>
+                        <a href="https://calendly.com/binhan" target="_blank" class="inline-flex items-center text-teal font-semibold hover:text-navy transition text-lg min-h-[44px]">
+                            Book Consultation
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 rounded-2xl p-8 border border-gray-200">
+                        <h3 class="text-2xl font-bold text-navy mb-6 font-heading">Structure Options</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Sole Trader</h4>
+                                    <p class="text-gray-600 text-sm">Simple structure ideal for starting out</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Company Structure</h4>
+                                    <p class="text-gray-600 text-sm">Limited liability with tax advantages</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Trust Structures</h4>
+                                    <p class="text-gray-600 text-sm">Flexible income distribution and asset protection</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Partnership</h4>
+                                    <p class="text-gray-600 text-sm">Shared ownership and responsibility</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 4: Bookkeeping & Payroll -->
+            <div id="bookkeeping" class="mb-20 scroll-mt-32">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 lg:order-1 bg-gray-50 rounded-2xl p-8 border border-gray-200">
+                        <h3 class="text-2xl font-bold text-navy mb-6 font-heading">Our Process</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Monthly Reconciliation</h4>
+                                    <p class="text-gray-600 text-sm">Regular review and reconciliation of all transactions</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Accurate Records</h4>
+                                    <p class="text-gray-600 text-sm">Meticulous record-keeping for compliance and reporting</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Payroll Processing</h4>
+                                    <p class="text-gray-600 text-sm">Timely and accurate employee payments</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Reporting & Insights</h4>
+                                    <p class="text-gray-600 text-sm">Regular financial reporting and business insights</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 lg:order-2">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-navy/10 rounded-lg mb-6">
+                            <svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4 font-heading">Bookkeeping & Payroll</h2>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            Accurate, timely bookkeeping and compliant payroll processing to keep your business running smoothly and your records audit-ready.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Monthly or quarterly bookkeeping services</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Payroll processing and superannuation compliance</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Bank and credit card reconciliation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Financial reporting and cashflow management</span>
+                            </li>
+                        </ul>
+                        <a href="pricing.html" class="inline-flex items-center text-teal font-semibold hover:text-navy transition text-lg min-h-[44px]">
+                            View Add-On Pricing
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 5: BAS & ASIC Compliance -->
+            <div id="compliance" class="scroll-mt-32">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-navy/10 rounded-lg mb-6">
+                            <svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4 font-heading">BAS & ASIC Compliance</h2>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            Timely BAS lodgements and ASIC compliance management to keep you fully compliant with Australian regulations and avoid penalties.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Quarterly and monthly BAS preparation and lodgement</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">GST compliance and reporting</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">ASIC annual review and lodgements</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-teal mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-700">Company register maintenance</span>
+                            </li>
+                        </ul>
+                        <a href="contact.html" class="inline-flex items-center text-teal font-semibold hover:text-navy transition text-lg min-h-[44px]">
+                            Get Started
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 rounded-2xl p-8 border border-gray-200">
+                        <h3 class="text-2xl font-bold text-navy mb-6 font-heading">Compliance Coverage</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">BAS Preparation</h4>
+                                    <p class="text-gray-600 text-sm">Complete Business Activity Statement processing</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Timely Lodgement</h4>
+                                    <p class="text-gray-600 text-sm">Never miss a deadline with our proactive reminders</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">ASIC Management</h4>
+                                    <p class="text-gray-600 text-sm">Complete annual review and compliance obligations</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-2 h-2 bg-teal rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                <div>
+                                    <h4 class="font-semibold text-navy mb-1">Penalty Prevention</h4>
+                                    <p class="text-gray-600 text-sm">Avoid costly fines with our compliance expertise</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-navy via-navy to-[#2a2d5f] text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 font-heading">Ready to Experience Strategic Advisory?</h2>
+            <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                Book a free 15-minute consultation to discuss which services are right for your business.
+            </p>
+            <a href="https://calendly.com/binhan" target="_blank" class="inline-flex items-center justify-center px-8 py-4 bg-teal text-white font-semibold rounded-lg hover:bg-teal/90 transition text-lg min-h-[44px]">
+                Book Free Consultation
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 font-heading">Binh An</h3>
+                    <p class="text-gray-400 leading-relaxed">Strategic business advisory and accounting services for South West Sydney SMEs.</p>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 font-heading">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="services.html#accounting" class="text-gray-400 hover:text-teal transition">Accounting & Tax</a></li>
+                        <li><a href="services.html#tax-planning" class="text-gray-400 hover:text-teal transition">Tax Planning</a></li>
+                        <li><a href="services.html#structuring" class="text-gray-400 hover:text-teal transition">Business Structuring</a></li>
+                        <li><a href="services.html#bookkeeping" class="text-gray-400 hover:text-teal transition">Bookkeeping & Payroll</a></li>
+                        <li><a href="services.html#compliance" class="text-gray-400 hover:text-teal transition">BAS & ASIC</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 font-heading">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-teal transition">About Us</a></li>
+                        <li><a href="pricing.html" class="text-gray-400 hover:text-teal transition">Pricing</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-teal transition">Resources</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-teal transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 font-heading">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>South West Sydney</li>
+                        <li>New South Wales, Australia</li>
+                        <li><a href="mailto:hello@binhan.com.au" class="hover:text-teal transition">hello@binhan.com.au</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Binh An Business Advisory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

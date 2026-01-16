@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources & Insights - Binh An Business Advisory</title>
+    <meta name="description" content="Tax tips, business insights, and financial guides for Australian small business owners from Binh An Business Advisory.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#202245',
+                        teal: '#64c6c4',
+                        'light-green': '#a3ca6a',
+                        charcoal: '#2b2b2e',
+                        slate: '#70747b',
+                        cloud: '#e8ebed',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        opensans: ['Open Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Open Sans', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-white text-charcoal">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-charcoal/10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-4">
+                    <div class="w-10 h-10 bg-navy flex items-center justify-center">
+                        <span class="text-white font-poppins font-bold text-lg">BA</span>
+                    </div>
+                    <div class="hidden sm:block">
+                        <span class="font-poppins font-semibold text-navy text-lg tracking-tight">Binh An</span>
+                        <span class="block text-xs text-slate uppercase tracking-widest">Business Advisory</span>
+                    </div>
+                </a>
+
+                <div class="hidden lg:flex items-center space-x-10">
+                    <a href="index.html" class="text-slate hover:text-navy transition-colors font-medium">Home</a>
+                    <a href="services.html" class="text-slate hover:text-navy transition-colors font-medium">Services</a>
+                    <a href="about.html" class="text-slate hover:text-navy transition-colors font-medium">About</a>
+                    <a href="pricing.html" class="text-slate hover:text-navy transition-colors font-medium">Pricing</a>
+                    <a href="blog.html" class="text-navy font-medium border-b-2 border-navy pb-1">Resources</a>
+                    <a href="contact.html" class="text-slate hover:text-navy transition-colors font-medium">Contact</a>
+                </div>
+
+                <a href="contact.html" class="hidden lg:inline-flex bg-navy text-white px-6 py-3 font-semibold hover:bg-charcoal transition-colors">
+                    Book a Call
+                </a>
+
+                <button class="lg:hidden p-2" onclick="toggleMenu()">
+                    <svg class="w-6 h-6 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-charcoal/10">
+            <div class="px-6 py-6 space-y-4">
+                <a href="index.html" class="block text-slate hover:text-navy transition-colors font-medium py-2 pl-4">Home</a>
+                <a href="services.html" class="block text-slate hover:text-navy transition-colors font-medium py-2 pl-4">Services</a>
+                <a href="about.html" class="block text-slate hover:text-navy transition-colors font-medium py-2 pl-4">About</a>
+                <a href="pricing.html" class="block text-slate hover:text-navy transition-colors font-medium py-2 pl-4">Pricing</a>
+                <a href="blog.html" class="block text-navy font-medium py-2 border-l-2 border-navy pl-4">Resources</a>
+                <a href="contact.html" class="block text-slate hover:text-navy transition-colors font-medium py-2 pl-4">Contact</a>
+                <a href="contact.html" class="block bg-navy text-white px-6 py-3 font-semibold text-center mt-4">Book a Call</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 lg:px-8 border-b border-charcoal/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="max-w-3xl">
+                <p class="text-teal font-medium uppercase tracking-widest text-sm mb-6">Resources</p>
+                <h1 class="font-poppins text-4xl md:text-5xl font-bold text-navy leading-tight mb-6">
+                    Insights & guides
+                </h1>
+                <p class="text-xl text-slate leading-relaxed">
+                    Practical tips and guides to help you make smarter financial decisions for your business.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="py-8 px-6 lg:px-8 border-b border-charcoal/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-wrap gap-4">
+                <button class="bg-navy text-white px-5 py-2 font-medium text-sm">All</button>
+                <button class="border border-charcoal/20 text-slate px-5 py-2 font-medium text-sm hover:border-navy hover:text-navy transition-colors">Tax Tips</button>
+                <button class="border border-charcoal/20 text-slate px-5 py-2 font-medium text-sm hover:border-navy hover:text-navy transition-colors">Business Growth</button>
+                <button class="border border-charcoal/20 text-slate px-5 py-2 font-medium text-sm hover:border-navy hover:text-navy transition-colors">Compliance</button>
+                <button class="border border-charcoal/20 text-slate px-5 py-2 font-medium text-sm hover:border-navy hover:text-navy transition-colors">Guides</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="py-16 px-6 lg:px-8 border-b border-charcoal/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-px bg-charcoal/10">
+                <div class="bg-navy p-12 text-white">
+                    <p class="text-teal font-medium uppercase tracking-widest text-sm mb-4">Featured</p>
+                    <h2 class="font-poppins text-2xl md:text-3xl font-bold mb-4">
+                        2024 Tax Planning Guide for Small Business Owners
+                    </h2>
+                    <p class="text-white/70 mb-6">
+                        Essential strategies to minimize your tax liability and maximize deductions before the end of the financial year.
+                    </p>
+                    <a href="#" class="inline-flex items-center gap-2 text-teal font-semibold hover:gap-3 transition-all">
+                        Read Article
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="bg-cloud p-12 flex items-center justify-center">
+                    <div class="w-24 h-24 border-2 border-navy flex items-center justify-center">
+                        <svg class="w-12 h-12 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Grid -->
+    <section class="py-20 px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-charcoal/10">
+                <!-- Article 1 -->
+                <article class="bg-white p-8 group">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="text-teal text-xs font-medium uppercase tracking-wider">Tax Tips</span>
+                        <span class="text-slate text-xs">5 min read</span>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-3 group-hover:text-teal transition-colors">
+                        Understanding BAS: A Simple Guide for Business Owners
+                    </h3>
+                    <p class="text-slate text-sm mb-4">
+                        Everything you need to know about Business Activity Statements and how to lodge them correctly.
+                    </p>
+                    <a href="#" class="text-teal font-medium text-sm hover:underline">Read more →</a>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="bg-white p-8 group">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="text-light-green text-xs font-medium uppercase tracking-wider">Business Growth</span>
+                        <span class="text-slate text-xs">8 min read</span>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-3 group-hover:text-teal transition-colors">
+                        5 Signs It's Time to Change Your Business Structure
+                    </h3>
+                    <p class="text-slate text-sm mb-4">
+                        Is your current structure holding you back? Learn when to consider restructuring for growth.
+                    </p>
+                    <a href="#" class="text-teal font-medium text-sm hover:underline">Read more →</a>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="bg-white p-8 group">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="text-navy text-xs font-medium uppercase tracking-wider">Compliance</span>
+                        <span class="text-slate text-xs">4 min read</span>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-3 group-hover:text-teal transition-colors">
+                        ASIC Compliance Checklist for Company Directors
+                    </h3>
+                    <p class="text-slate text-sm mb-4">
+                        Stay on top of your obligations with our comprehensive compliance checklist for directors.
+                    </p>
+                    <a href="#" class="text-teal font-medium text-sm hover:underline">Read more →</a>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="bg-white p-8 group">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="text-teal text-xs font-medium uppercase tracking-wider">Tax Tips</span>
+                        <span class="text-slate text-xs">6 min read</span>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-3 group-hover:text-teal transition-colors">
+                        Superannuation Strategies for Small Business Owners
+                    </h3>
+                    <p class="text-slate text-sm mb-4">
+                        Maximize your retirement savings while minimizing tax through smart super contributions.
+                    </p>
+                    <a href="#" class="text-teal font-medium text-sm hover:underline">Read more →</a>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="bg-white p-8 group">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="text-light-green text-xs font-medium uppercase tracking-wider">Business Growth</span>
+                        <span class="text-slate text-xs">7 min read</span>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-3 group-hover:text-teal transition-colors">
+                        Setting Up Your Business for Scale: A Financial Framework
+                    </h3>
+                    <p class="text-slate text-sm mb-4">
+                        Build the financial foundation your business needs to grow sustainably.
+                    </p>
+                    <a href="#" class="text-teal font-medium text-sm hover:underline">Read more →</a>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="bg-white p-8 group">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="text-navy text-xs font-medium uppercase tracking-wider">Guides</span>
+                        <span class="text-slate text-xs">10 min read</span>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-3 group-hover:text-teal transition-colors">
+                        End of Financial Year Checklist: What You Need to Do Before June 30
+                    </h3>
+                    <p class="text-slate text-sm mb-4">
+                        A comprehensive guide to preparing your business for the end of the financial year.
+                    </p>
+                    <a href="#" class="text-teal font-medium text-sm hover:underline">Read more →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-20 px-6 lg:px-8 bg-cloud">
+        <div class="max-w-4xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-teal font-medium uppercase tracking-widest text-sm mb-4">Newsletter</p>
+                    <h2 class="font-poppins text-3xl font-bold text-navy mb-4">
+                        Stay informed
+                    </h2>
+                    <p class="text-slate">
+                        Get practical tax tips and business insights delivered to your inbox. No spam, just valuable content.
+                    </p>
+                </div>
+                <div>
+                    <form class="space-y-4">
+                        <input type="email" placeholder="Enter your email" class="w-full px-5 py-4 border border-charcoal/20 bg-white focus:border-navy focus:outline-none">
+                        <button type="submit" class="w-full bg-navy text-white px-6 py-4 font-semibold hover:bg-charcoal transition-colors">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6 lg:px-8 bg-navy text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-poppins text-3xl md:text-4xl font-bold mb-6">
+                Ready to take the next step?
+            </h2>
+            <p class="text-white/70 text-xl mb-10">
+                Book a free discovery call and let's discuss how we can help your business thrive.
+            </p>
+            <a href="contact.html" class="inline-flex bg-white text-navy px-8 py-4 font-semibold hover:bg-cloud transition-colors">
+                Book Free Discovery Call
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-16 px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-white flex items-center justify-center">
+                            <span class="text-charcoal font-poppins font-bold">BA</span>
+                        </div>
+                        <span class="font-poppins font-semibold text-lg">Binh An</span>
+                    </div>
+                    <p class="text-white/60 text-sm">
+                        Strategic business advisory for small business owners in South West Sydney.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-poppins font-semibold mb-4 uppercase text-sm tracking-wider">Services</h4>
+                    <ul class="space-y-2 text-white/60 text-sm">
+                        <li><a href="services.html" class="hover:text-white transition-colors">Business Accounting</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Tax Planning</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Business Structuring</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Bookkeeping</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-poppins font-semibold mb-4 uppercase text-sm tracking-wider">Company</h4>
+                    <ul class="space-y-2 text-white/60 text-sm">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="pricing.html" class="hover:text-white transition-colors">Pricing</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Resources</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-poppins font-semibold mb-4 uppercase text-sm tracking-wider">Contact</h4>
+                    <ul class="space-y-2 text-white/60 text-sm">
+                        <li>South West Sydney, NSW</li>
+                        <li><a href="mailto:hello@binhan.com.au" class="hover:text-white transition-colors">hello@binhan.com.au</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 text-center text-white/40 text-sm">
+                <p>&copy; 2024 Binh An Business Advisory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>

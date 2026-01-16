@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Option 1: Trust & Authority - Binh An Business Advisory</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-navy': '#202245',
+                        'brand-teal': '#64c6c4',
+                        'brand-green': '#a3ca6a',
+                        'brand-charcoal': '#2b2b2e',
+                        'brand-slate': '#70747b',
+                        'brand-cloud': '#e8ebed',
+                        'brand-gold': '#a49c86',
+                    },
+                    fontFamily: {
+                        'heading': ['Poppins', 'sans-serif'],
+                        'body': ['Open Sans', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-brand-charcoal">
+
+    <!-- Floating Navigation -->
+    <nav class="fixed top-4 left-4 right-4 z-50 bg-white/95 backdrop-blur-sm shadow-lg rounded-2xl border border-brand-cloud">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-brand-teal to-brand-green rounded-full flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <span class="font-heading font-semibold text-xl text-brand-navy">Binh An</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-sm font-medium text-brand-slate hover:text-brand-navy transition-colors duration-200 cursor-pointer">Services</a>
+                    <a href="#about" class="text-sm font-medium text-brand-slate hover:text-brand-navy transition-colors duration-200 cursor-pointer">About Us</a>
+                    <a href="#blog" class="text-sm font-medium text-brand-slate hover:text-brand-navy transition-colors duration-200 cursor-pointer">Blog</a>
+                    <a href="#contact" class="text-sm font-medium text-brand-slate hover:text-brand-navy transition-colors duration-200 cursor-pointer">Contact</a>
+                    <button class="bg-brand-navy hover:bg-brand-teal text-white px-6 py-2.5 rounded-lg font-medium text-sm transition-colors duration-200 cursor-pointer min-h-[44px]">
+                        Book a Discovery Call
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-brand-navy min-h-[44px] min-w-[44px] flex items-center justify-center cursor-pointer">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-brand-navy via-brand-navy to-[#2a2d58]">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="text-white">
+                    <div class="inline-flex items-center space-x-2 bg-brand-teal/20 px-4 py-2 rounded-full mb-6">
+                        <svg class="w-4 h-4 text-brand-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm font-medium text-brand-teal">Trusted by 100+ SMEs</span>
+                    </div>
+
+                    <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                        Your Strategic Partner in Business Growth
+                    </h1>
+
+                    <p class="text-lg text-gray-300 mb-8 leading-relaxed">
+                        Binh An Business Advisory partners with small business owners on their journey to grow, succeed, and build long-term wealth through strategic, proactive guidance and modern accounting solutions.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-brand-teal hover:bg-brand-green text-white px-8 py-4 rounded-lg font-semibold text-base transition-colors duration-200 cursor-pointer min-h-[44px]">
+                            Book Free 15-Min Consultation
+                        </button>
+                        <button class="border-2 border-white/30 hover:border-white text-white px-8 py-4 rounded-lg font-semibold text-base transition-colors duration-200 cursor-pointer min-h-[44px]">
+                            Learn More
+                        </button>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="mt-12 flex items-center space-x-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-brand-teal">10+</div>
+                            <div class="text-sm text-gray-400 mt-1">Years Experience</div>
+                        </div>
+                        <div class="w-px h-12 bg-white/20"></div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-brand-green">100+</div>
+                            <div class="text-sm text-gray-400 mt-1">Clients Served</div>
+                        </div>
+                        <div class="w-px h-12 bg-white/20"></div>
+                        <div class="text-center">
+                            <div class="flex items-center justify-center space-x-1 text-brand-green mb-1">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            </div>
+                            <div class="text-sm text-gray-400">5.0 Rating</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Image/Illustration -->
+                <div class="hidden lg:block">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20">
+                        <div class="space-y-4">
+                            <div class="bg-gradient-to-r from-brand-teal/30 to-brand-green/30 rounded-xl p-6 backdrop-blur-sm">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <div class="w-10 h-10 bg-brand-teal rounded-lg flex items-center justify-center">
+                                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                                        </svg>
+                                    </div>
+                                    <span class="text-white font-semibold">Strategic Tax Planning</span>
+                                </div>
+                                <p class="text-gray-200 text-sm">Proactive tax strategies that build long-term wealth</p>
+                            </div>
+
+                            <div class="bg-gradient-to-r from-brand-green/30 to-brand-teal/30 rounded-xl p-6 backdrop-blur-sm">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <div class="w-10 h-10 bg-brand-green rounded-lg flex items-center justify-center">
+                                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                        </svg>
+                                    </div>
+                                    <span class="text-white font-semibold">Business Advisory</span>
+                                </div>
+                                <p class="text-gray-200 text-sm">Clear guidance for every stage of your business journey</p>
+                            </div>
+
+                            <div class="bg-gradient-to-r from-brand-teal/30 to-brand-green/30 rounded-xl p-6 backdrop-blur-sm">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <div class="w-10 h-10 bg-brand-teal rounded-lg flex items-center justify-center">
+                                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                                        </svg>
+                                    </div>
+                                    <span class="text-white font-semibold">Compliance & Peace of Mind</span>
+                                </div>
+                                <p class="text-gray-200 text-sm">Stay compliant while focusing on growth</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-brand-navy mb-4">Our Services</h2>
+                <p class="text-lg text-brand-slate max-w-2xl mx-auto">
+                    Comprehensive accounting and advisory services tailored for small and medium-sized businesses
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-white border border-brand-cloud rounded-2xl p-8 hover:shadow-xl transition-all duration-300 cursor-pointer group">
+                    <div class="w-14 h-14 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-teal group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-7 h-7 text-brand-teal group-hover:text-white transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-navy mb-3">Small Business Accounting & Tax</h3>
+                    <p class="text-brand-slate leading-relaxed mb-4">
+                        Comprehensive accounting and tax compliance for SMEs across all industries
+                    </p>
+                    <a href="#" class="text-brand-teal font-semibold text-sm hover:text-brand-navy transition-colors duration-200 inline-flex items-center cursor-pointer">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-white border border-brand-cloud rounded-2xl p-8 hover:shadow-xl transition-all duration-300 cursor-pointer group">
+                    <div class="w-14 h-14 bg-brand-green/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-green group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-7 h-7 text-brand-green group-hover:text-white transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-navy mb-3">Strategic Tax Planning</h3>
+                    <p class="text-brand-slate leading-relaxed mb-4">
+                        Proactive tax strategies designed to minimize liability and maximize wealth creation
+                    </p>
+                    <a href="#" class="text-brand-green font-semibold text-sm hover:text-brand-navy transition-colors duration-200 inline-flex items-center cursor-pointer">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-white border border-brand-cloud rounded-2xl p-8 hover:shadow-xl transition-all duration-300 cursor-pointer group">
+                    <div class="w-14 h-14 bg-brand-navy/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-navy group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-7 h-7 text-brand-navy group-hover:text-white transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-navy mb-3">Business Structuring</h3>
+                    <p class="text-brand-slate leading-relaxed mb-4">
+                        Expert guidance on optimal business structures for tax efficiency and asset protection
+                    </p>
+                    <a href="#" class="text-brand-navy font-semibold text-sm hover:text-brand-teal transition-colors duration-200 inline-flex items-center cursor-pointer">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="bg-white border border-brand-cloud rounded-2xl p-8 hover:shadow-xl transition-all duration-300 cursor-pointer group">
+                    <div class="w-14 h-14 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-teal group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-7 h-7 text-brand-teal group-hover:text-white transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-navy mb-3">Bookkeeping & Payroll</h3>
+                    <p class="text-brand-slate leading-relaxed mb-4">
+                        Accurate, timely bookkeeping and payroll services to keep your business running smoothly
+                    </p>
+                    <a href="#" class="text-brand-teal font-semibold text-sm hover:text-brand-navy transition-colors duration-200 inline-flex items-center cursor-pointer">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="bg-white border border-brand-cloud rounded-2xl p-8 hover:shadow-xl transition-all duration-300 cursor-pointer group">
+                    <div class="w-14 h-14 bg-brand-green/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-green group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-7 h-7 text-brand-green group-hover:text-white transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-brand-navy mb-3">BAS & ASIC Compliance</h3>
+                    <p class="text-brand-slate leading-relaxed mb-4">
+                        Timely lodgement and compliance management for BAS, ASIC, and regulatory requirements
+                    </p>
+                    <a href="#" class="text-brand-green font-semibold text-sm hover:text-brand-navy transition-colors duration-200 inline-flex items-center cursor-pointer">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-brand-navy to-brand-teal">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mb-6">
+                Ready to Build Long-Term Prosperity?
+            </h2>
+            <p class="text-xl text-gray-200 mb-8">
+                Book a free 15-minute consultation to discuss your business goals
+            </p>
+            <button class="bg-white hover:bg-brand-green text-brand-navy px-10 py-4 rounded-lg font-semibold text-lg transition-all duration-200 cursor-pointer min-h-[44px] shadow-xl hover:shadow-2xl hover:scale-105">
+                Schedule Your Free Consultation
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer Note -->
+    <div class="py-8 px-4 text-center bg-white">
+        <p class="text-sm text-brand-slate">
+            <strong>Design Option 1: Trust & Authority</strong> - Professional, credible, navy-dominant with strong hierarchy
+        </p>
+    </div>
+
+    <script>
+        // Sound notification
+        const audio = new Audio('/System/Library/Sounds/Hero.aiff');
+        window.addEventListener('load', () => {
+            // Uncomment to enable sound on load
+            // audio.play().catch(e => console.log('Audio play failed:', e));
+        });
+    </script>
+
+</body>
+</html>

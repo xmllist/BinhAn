@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - Binh An Business Advisory</title>
+    <meta name="description" content="Transparent, fixed monthly pricing for accounting and business advisory services. Choose the plan that fits your business needs.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#202245',
+                        teal: '#64c6c4',
+                        'light-green': '#a3ca6a',
+                        charcoal: '#2b2b2e',
+                        slate: '#70747b',
+                        cloud: '#e8ebed',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        opensans: ['Open Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Open Sans', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-white text-charcoal">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-charcoal/10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-4">
+                    <div class="w-10 h-10 bg-navy flex items-center justify-center">
+                        <span class="text-white font-poppins font-bold text-lg">BA</span>
+                    </div>
+                    <div class="hidden sm:block">
+                        <span class="font-poppins font-semibold text-navy text-lg tracking-tight">Binh An</span>
+                        <span class="block text-xs text-slate uppercase tracking-widest">Business Advisory</span>
+                    </div>
+                </a>
+
+                <div class="hidden lg:flex items-center space-x-10">
+                    <a href="index.html" class="text-slate hover:text-navy transition-colors font-medium">Home</a>
+                    <a href="services.html" class="text-slate hover:text-navy transition-colors font-medium">Services</a>
+                    <a href="about.html" class="text-slate hover:text-navy transition-colors font-medium">About</a>
+                    <a href="pricing.html" class="text-navy font-medium border-b-2 border-navy pb-1">Pricing</a>
+                    <a href="blog.html" class="text-slate hover:text-navy transition-colors font-medium">Resources</a>
+                    <a href="contact.html" class="text-slate hover:text-navy transition-colors font-medium">Contact</a>
+                </div>
+
+                <a href="contact.html" class="hidden lg:inline-flex bg-navy text-white px-6 py-3 font-semibold hover:bg-charcoal transition-colors">
+                    Book a Call
+                </a>
+
+                <button class="lg:hidden p-2" onclick="toggleMenu()">
+                    <svg class="w-6 h-6 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-charcoal/10">
+            <div class="px-6 py-6 space-y-4">
+                <a href="index.html" class="block text-slate hover:text-navy transition-colors font-medium py-2 pl-4">Home</a>
+                <a href="services.html" class="block text-slate hover:text-navy transition-colors font-medium py-2 pl-4">Services</a>
+                <a href="about.html" class="block text-slate hover:text-navy transition-colors font-medium py-2 pl-4">About</a>
+                <a href="pricing.html" class="block text-navy font-medium py-2 border-l-2 border-navy pl-4">Pricing</a>
+                <a href="blog.html" class="block text-slate hover:text-navy transition-colors font-medium py-2 pl-4">Resources</a>
+                <a href="contact.html" class="block text-slate hover:text-navy transition-colors font-medium py-2 pl-4">Contact</a>
+                <a href="contact.html" class="block bg-navy text-white px-6 py-3 font-semibold text-center mt-4">Book a Call</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 lg:px-8 border-b border-charcoal/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="max-w-3xl">
+                <p class="text-teal font-medium uppercase tracking-widest text-sm mb-6">Pricing</p>
+                <h1 class="font-poppins text-4xl md:text-5xl font-bold text-navy leading-tight mb-6">
+                    Transparent, fixed monthly pricing
+                </h1>
+                <p class="text-xl text-slate leading-relaxed">
+                    No surprises. No hidden fees. Choose the plan that fits your business and budget with confidence.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sole Trader Plans -->
+    <section class="py-20 px-6 lg:px-8 border-b border-charcoal/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-12">
+                <p class="text-teal font-medium uppercase tracking-widest text-sm mb-4">For Sole Traders</p>
+                <h2 class="font-poppins text-3xl font-bold text-navy">Sole Trader Subscriptions</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-charcoal/10">
+                <!-- Starter -->
+                <div class="bg-white p-8">
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-2">Starter</h3>
+                    <div class="mb-6">
+                        <span class="font-poppins text-4xl font-bold text-navy">$60</span>
+                        <span class="text-slate">/month</span>
+                    </div>
+                    <p class="text-slate text-sm mb-6">For new sole traders just getting started</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Annual Tax Return</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Email Support</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>ATO Correspondence</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block w-full text-center border-2 border-navy text-navy px-6 py-3 font-semibold hover:bg-navy hover:text-white transition-colors">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Essential -->
+                <div class="bg-white p-8">
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-2">Essential</h3>
+                    <div class="mb-6">
+                        <span class="font-poppins text-4xl font-bold text-navy">$90</span>
+                        <span class="text-slate">/month</span>
+                    </div>
+                    <p class="text-slate text-sm mb-6">For established sole traders</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Everything in Starter</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>BAS Reconciliation</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Phone Support</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block w-full text-center border-2 border-navy text-navy px-6 py-3 font-semibold hover:bg-navy hover:text-white transition-colors">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Professional -->
+                <div class="bg-cloud p-8 border-2 border-navy">
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="font-poppins font-semibold text-navy text-xl">Professional</h3>
+                        <span class="text-xs bg-navy text-white px-2 py-1 uppercase tracking-wider">Popular</span>
+                    </div>
+                    <div class="mb-6">
+                        <span class="font-poppins text-4xl font-bold text-navy">$150</span>
+                        <span class="text-slate">/month</span>
+                    </div>
+                    <p class="text-slate text-sm mb-6">For growing sole traders</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Everything in Essential</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Tax Planning Session</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Year-End Review</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block w-full text-center bg-navy text-white px-6 py-3 font-semibold hover:bg-charcoal transition-colors">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Premium -->
+                <div class="bg-white p-8">
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-2">Premium</h3>
+                    <div class="mb-6">
+                        <span class="font-poppins text-4xl font-bold text-navy">$200</span>
+                        <span class="text-slate">/month</span>
+                    </div>
+                    <p class="text-slate text-sm mb-6">Full-service for complex needs</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Everything in Professional</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Quarterly Reviews</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Priority Support</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block w-full text-center border-2 border-navy text-navy px-6 py-3 font-semibold hover:bg-navy hover:text-white transition-colors">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+            <p class="text-slate text-sm mt-4">*All prices exclude GST</p>
+        </div>
+    </section>
+
+    <!-- Business Services Plans -->
+    <section class="py-20 px-6 lg:px-8 border-b border-charcoal/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-12">
+                <p class="text-teal font-medium uppercase tracking-widest text-sm mb-4">For Companies & Trusts</p>
+                <h2 class="font-poppins text-3xl font-bold text-navy">Business Service Subscriptions</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-charcoal/10">
+                <!-- Seedling -->
+                <div class="bg-white p-8">
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-2">Seedling</h3>
+                    <div class="mb-6">
+                        <span class="font-poppins text-4xl font-bold text-navy">$150</span>
+                        <span class="text-slate">/month</span>
+                    </div>
+                    <p class="text-slate text-sm mb-6">For new businesses</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Annual Tax Return</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Financial Statements</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Email Support</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block w-full text-center border-2 border-navy text-navy px-6 py-3 font-semibold hover:bg-navy hover:text-white transition-colors">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Sapling -->
+                <div class="bg-white p-8">
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-2">Sapling</h3>
+                    <div class="mb-6">
+                        <span class="font-poppins text-4xl font-bold text-navy">$220</span>
+                        <span class="text-slate">/month</span>
+                    </div>
+                    <p class="text-slate text-sm mb-6">For established businesses</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Everything in Seedling</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>BAS Reconciliation</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Phone Support</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block w-full text-center border-2 border-navy text-navy px-6 py-3 font-semibold hover:bg-navy hover:text-white transition-colors">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Growing -->
+                <div class="bg-cloud p-8 border-2 border-navy">
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="font-poppins font-semibold text-navy text-xl">Growing</h3>
+                        <span class="text-xs bg-navy text-white px-2 py-1 uppercase tracking-wider">Popular</span>
+                    </div>
+                    <div class="mb-6">
+                        <span class="font-poppins text-4xl font-bold text-navy">$300</span>
+                        <span class="text-slate">/month</span>
+                    </div>
+                    <p class="text-slate text-sm mb-6">For growing businesses</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Everything in Sapling</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Tax Planning</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Year-End Consultation</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block w-full text-center bg-navy text-white px-6 py-3 font-semibold hover:bg-charcoal transition-colors">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Maturing -->
+                <div class="bg-white p-8">
+                    <h3 class="font-poppins font-semibold text-navy text-xl mb-2">Maturing</h3>
+                    <div class="mb-6">
+                        <span class="font-poppins text-4xl font-bold text-navy">$400</span>
+                        <span class="text-slate">/month</span>
+                    </div>
+                    <p class="text-slate text-sm mb-6">For mature businesses</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Everything in Growing</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Quarterly Reviews</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <svg class="w-5 h-5 text-teal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Priority Support</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block w-full text-center border-2 border-navy text-navy px-6 py-3 font-semibold hover:bg-navy hover:text-white transition-colors">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+            <p class="text-slate text-sm mt-4">*All prices exclude GST</p>
+        </div>
+    </section>
+
+    <!-- Add-ons -->
+    <section class="py-20 px-6 lg:px-8 bg-cloud">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-16">
+                <div class="lg:col-span-4">
+                    <p class="text-teal font-medium uppercase tracking-widest text-sm mb-4">Optional Add-ons</p>
+                    <h2 class="font-poppins text-3xl font-bold text-navy">
+                        Customize your plan
+                    </h2>
+                </div>
+                <div class="lg:col-span-8">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 border border-charcoal/10">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-poppins font-semibold text-navy">Quarterly BAS Lodgement</h3>
+                                <span class="text-teal font-semibold">+$70-130</span>
+                            </div>
+                            <p class="text-slate text-sm">Full BAS preparation and lodgement each quarter</p>
+                        </div>
+                        <div class="bg-white p-6 border border-charcoal/10">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-poppins font-semibold text-navy">Monthly IAS Lodgement</h3>
+                                <span class="text-teal font-semibold">+$50-80</span>
+                            </div>
+                            <p class="text-slate text-sm">Monthly Instalment Activity Statement lodgement</p>
+                        </div>
+                        <div class="bg-white p-6 border border-charcoal/10">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-poppins font-semibold text-navy">Individual Tax Return</h3>
+                                <span class="text-teal font-semibold">+$13/person</span>
+                            </div>
+                            <p class="text-slate text-sm">Personal tax returns for directors/owners</p>
+                        </div>
+                        <div class="bg-white p-6 border border-charcoal/10">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-poppins font-semibold text-navy">Rental Schedule</h3>
+                                <span class="text-teal font-semibold">+$10/property</span>
+                            </div>
+                            <p class="text-slate text-sm">Investment property tax schedules</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6 lg:px-8 bg-navy text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-poppins text-3xl md:text-4xl font-bold mb-6">
+                Not sure which plan is right for you?
+            </h2>
+            <p class="text-white/70 text-xl mb-10">
+                Book a free discovery call and we'll recommend the perfect plan for your business.
+            </p>
+            <a href="contact.html" class="inline-flex bg-white text-navy px-8 py-4 font-semibold hover:bg-cloud transition-colors">
+                Book Free Discovery Call
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-16 px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-white flex items-center justify-center">
+                            <span class="text-charcoal font-poppins font-bold">BA</span>
+                        </div>
+                        <span class="font-poppins font-semibold text-lg">Binh An</span>
+                    </div>
+                    <p class="text-white/60 text-sm">
+                        Strategic business advisory for small business owners in South West Sydney.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-poppins font-semibold mb-4 uppercase text-sm tracking-wider">Services</h4>
+                    <ul class="space-y-2 text-white/60 text-sm">
+                        <li><a href="services.html" class="hover:text-white transition-colors">Business Accounting</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Tax Planning</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Business Structuring</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Bookkeeping</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-poppins font-semibold mb-4 uppercase text-sm tracking-wider">Company</h4>
+                    <ul class="space-y-2 text-white/60 text-sm">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="pricing.html" class="hover:text-white transition-colors">Pricing</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Resources</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-poppins font-semibold mb-4 uppercase text-sm tracking-wider">Contact</h4>
+                    <ul class="space-y-2 text-white/60 text-sm">
+                        <li>South West Sydney, NSW</li>
+                        <li><a href="mailto:hello@binhan.com.au" class="hover:text-white transition-colors">hello@binhan.com.au</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 text-center text-white/40 text-sm">
+                <p>&copy; 2024 Binh An Business Advisory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Binh An Business Advisory</title>
+    <meta name="description" content="Get in touch with Binh An Business Advisory. Book a free discovery call or send us a message.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#202245',
+                        teal: '#64c6c4',
+                        lightgreen: '#a3ca6a',
+                        charcoal: '#2b2b2e',
+                        slate: '#70747b',
+                        cloud: '#e8ebed',
+                    },
+                    fontFamily: {
+                        heading: ['Poppins', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-body text-charcoal bg-white">
+    <!-- Navigation -->
+    <nav class="fixed top-4 left-4 right-4 z-50 bg-white/95 backdrop-blur-sm shadow-lg rounded-2xl border border-cloud">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-teal to-lightgreen rounded-full flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <span class="font-heading font-semibold text-xl text-navy">Binh An</span>
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="services.html" class="text-sm font-medium text-slate hover:text-navy transition-colors">Services</a>
+                    <a href="about.html" class="text-sm font-medium text-slate hover:text-navy transition-colors">About</a>
+                    <a href="pricing.html" class="text-sm font-medium text-slate hover:text-navy transition-colors">Pricing</a>
+                    <a href="blog.html" class="text-sm font-medium text-slate hover:text-navy transition-colors">Resources</a>
+                    <a href="contact.html" class="text-sm font-medium text-navy">Contact</a>
+                    <a href="contact.html" class="bg-navy hover:bg-teal text-white px-6 py-2.5 rounded-lg font-medium text-sm transition-colors min-h-[44px] inline-flex items-center">
+                        Book Discovery Call
+                    </a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden min-h-[44px] min-w-[44px] flex items-center justify-center text-navy">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-navy via-navy to-[#2a2d5f]">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="font-heading text-4xl md:text-5xl font-bold text-white mb-6">Get in Touch</h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto">Ready to start your journey? Book a free discovery call or send us a message.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-gray-50 rounded-2xl p-8 md:p-12 border border-cloud">
+                    <h2 class="font-heading text-2xl font-bold text-navy mb-6">Send Us a Message</h2>
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="firstName" class="block text-sm font-semibold text-charcoal mb-2">First Name *</label>
+                                <input type="text" id="firstName" required class="w-full px-4 py-3 border border-cloud rounded-lg focus:outline-none focus:ring-2 focus:ring-teal transition-all">
+                            </div>
+                            <div>
+                                <label for="lastName" class="block text-sm font-semibold text-charcoal mb-2">Last Name *</label>
+                                <input type="text" id="lastName" required class="w-full px-4 py-3 border border-cloud rounded-lg focus:outline-none focus:ring-2 focus:ring-teal transition-all">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-charcoal mb-2">Email Address *</label>
+                            <input type="email" id="email" required class="w-full px-4 py-3 border border-cloud rounded-lg focus:outline-none focus:ring-2 focus:ring-teal transition-all">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-semibold text-charcoal mb-2">Phone Number</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-3 border border-cloud rounded-lg focus:outline-none focus:ring-2 focus:ring-teal transition-all">
+                        </div>
+                        <div>
+                            <label for="business" class="block text-sm font-semibold text-charcoal mb-2">Business Name</label>
+                            <input type="text" id="business" class="w-full px-4 py-3 border border-cloud rounded-lg focus:outline-none focus:ring-2 focus:ring-teal transition-all">
+                        </div>
+                        <div>
+                            <label for="service" class="block text-sm font-semibold text-charcoal mb-2">Service of Interest</label>
+                            <select id="service" class="w-full px-4 py-3 border border-cloud rounded-lg focus:outline-none focus:ring-2 focus:ring-teal transition-all bg-white">
+                                <option value="">Select a service...</option>
+                                <option value="accounting">Accounting & Tax</option>
+                                <option value="tax-planning">Tax Planning</option>
+                                <option value="structuring">Business Structuring</option>
+                                <option value="bookkeeping">Bookkeeping & Payroll</option>
+                                <option value="compliance">BAS & ASIC Compliance</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-semibold text-charcoal mb-2">Message *</label>
+                            <textarea id="message" rows="4" required class="w-full px-4 py-3 border border-cloud rounded-lg focus:outline-none focus:ring-2 focus:ring-teal transition-all resize-none" placeholder="Tell us about your business and how we can help..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-navy hover:bg-teal text-white py-4 rounded-lg font-semibold text-lg transition-colors min-h-[44px]">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info & Calendly -->
+                <div class="space-y-8">
+                    <!-- Calendly -->
+                    <div class="bg-teal/10 rounded-2xl p-8 md:p-12 border border-teal/30">
+                        <h2 class="font-heading text-2xl font-bold text-navy mb-4">Book a Discovery Call</h2>
+                        <p class="text-slate mb-6">Schedule a free 15-minute consultation to discuss your business goals and how we can help.</p>
+                        <div class="bg-white rounded-xl p-8 border border-cloud text-center">
+                            <svg class="w-16 h-16 text-teal mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <p class="text-slate mb-4">Calendly integration will appear here</p>
+                            <a href="https://calendly.com" target="_blank" class="inline-block bg-teal hover:bg-navy text-white px-8 py-3 rounded-lg font-semibold transition-colors min-h-[44px]">Open Scheduler</a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Details -->
+                    <div class="bg-gray-50 rounded-2xl p-8 md:p-12 border border-cloud">
+                        <h2 class="font-heading text-2xl font-bold text-navy mb-6">Contact Details</h2>
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-teal/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-navy">Email</h4>
+                                    <a href="mailto:hello@binhan.com.au" class="text-teal hover:text-navy transition-colors">hello@binhan.com.au</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-teal/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-navy">Phone</h4>
+                                    <a href="tel:0280000000" class="text-teal hover:text-navy transition-colors">(02) 8000 0000</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-teal/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-navy">Location</h4>
+                                    <p class="text-slate">South West Sydney, NSW<br>Australia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Business Hours -->
+                    <div class="bg-navy rounded-2xl p-8 md:p-12 text-white">
+                        <h2 class="font-heading text-2xl font-bold mb-6">Business Hours</h2>
+                        <div class="space-y-3">
+                            <div class="flex justify-between"><span>Monday - Friday</span><span class="text-teal">9:00 AM - 5:30 PM</span></div>
+                            <div class="flex justify-between"><span>Saturday</span><span class="text-teal">By Appointment</span></div>
+                            <div class="flex justify-between"><span>Sunday</span><span class="text-gray-400">Closed</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Placeholder -->
+    <section class="px-4 sm:px-6 lg:px-8 pb-20">
+        <div class="max-w-7xl mx-auto">
+            <div class="bg-gray-200 rounded-2xl h-80 flex items-center justify-center border border-cloud">
+                <div class="text-center">
+                    <svg class="w-16 h-16 text-slate mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path>
+                    </svg>
+                    <p class="text-slate">Google Maps integration will appear here</p>
+                    <p class="text-sm text-slate mt-2">South West Sydney, NSW</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-white py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="font-heading text-2xl font-bold mb-4">Binh An</h3>
+                    <p class="text-gray-400">Strategic business advisory for South West Sydney SMEs.</p>
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="services.html" class="hover:text-teal transition-colors">Accounting & Tax</a></li>
+                        <li><a href="services.html" class="hover:text-teal transition-colors">Tax Planning</a></li>
+                        <li><a href="services.html" class="hover:text-teal transition-colors">Business Structuring</a></li>
+                        <li><a href="services.html" class="hover:text-teal transition-colors">Bookkeeping</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="about.html" class="hover:text-teal transition-colors">About Us</a></li>
+                        <li><a href="pricing.html" class="hover:text-teal transition-colors">Pricing</a></li>
+                        <li><a href="blog.html" class="hover:text-teal transition-colors">Resources</a></li>
+                        <li><a href="contact.html" class="hover:text-teal transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>South West Sydney, NSW</li>
+                        <li><a href="mailto:hello@binhan.com.au" class="hover:text-teal transition-colors">hello@binhan.com.au</a></li>
+                        <li>(02) 8000 0000</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Binh An Business Advisory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            alert('Mobile menu would open here');
+        });
+    </script>
+</body>
+</html>
