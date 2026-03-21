@@ -659,7 +659,7 @@ p { line-height: 1.6; color: var(--text-body); }
 .cta-mini-card p { color: rgba(255, 255, 255, 0.8); font-size: 0.8125rem; }
 
 /* ===== TESTIMONIALS ===== */
-.testimonials { position: relative; }
+.testimonials { position: relative; overflow: visible; }
 
 .testimonials__carousel {
   display: flex;
@@ -669,11 +669,15 @@ p { line-height: 1.6; color: var(--text-body); }
   -webkit-overflow-scrolling: touch;
   padding: 8px 0 24px;
   scrollbar-width: none;
+  margin: 0 -24px;
+  padding-left: 24px;
+  padding-right: 24px;
 }
 .testimonials__carousel::-webkit-scrollbar { display: none; }
 
 .testimonial-card {
-  min-width: 380px;
+  min-width: 360px;
+  max-width: 360px;
   background: white;
   border: 1px solid var(--border-light);
   border-radius: var(--radius-md);
