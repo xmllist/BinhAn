@@ -389,13 +389,9 @@ p { line-height: 1.6; color: var(--text-body); }
   box-shadow: var(--shadow-card);
   z-index: 2;
 }
-/* Figma positions relative to 576x650 container:
-   Card 1 (Asset Protection): x=323 y=32  → top-right, overlapping circle edge
-   Card 2 (Growth Analysis):  x=0   y=476 → bottom-left, below circle
-   Card 3 (Quote):            x=11  y=97  → left, near top of circle */
-.hero__float-card--1 { top: 5%; right: 5%; }
-.hero__float-card--2 { bottom: 0; left: 0; }
-.hero__float-card--3 { top: 15%; left: 2%; border-radius: 16px 16px 16px 6px; }
+.hero__float-card--1 { top: 5%; right: -10px; }
+.hero__float-card--2 { bottom: 25%; left: -30px; }
+.hero__float-card--3 { bottom: 10%; left: -20px; border-radius: 16px 16px 16px 6px; }
 
 .float-card__label { font-size: 0.75rem; color: var(--text-light); margin-bottom: 4px; }
 .float-card__value { font-weight: 600; color: var(--text-dark); font-size: 0.9375rem; }
